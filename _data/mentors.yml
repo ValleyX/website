@@ -3,6 +3,7 @@
 - name: Mr. Rainey
   role: Head coach
   note: Leads the whole program
+  alum: true
 - name: Mr. Wright
   role: Build
 - name: Mr. Barrett
@@ -14,3 +15,4 @@
   alum: true
 - name: John Jaeger
   role: CAD
+  alum: true

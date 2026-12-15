@@ -18,6 +18,7 @@
   scout_url: https://ftcscout.org/teams/2844
   logo: /assets/img/brand/valleyx-logo-white.png
   logo_alt: Valley X 2844 logo, 2015 World Champions
+  hero_photo: robot-born-yesterday
   photo: valleyx-team
   photo_w: 1385
   photo_h: 640
@@ -26,9 +27,9 @@
   tagline: Varsity FTC since 2008, and 2015 FIRST Tech Challenge World Champions.
   summary: >-
     Valley X is the varsity FIRST Tech Challenge team at Valley Christian High School, and the
-    team the rest of the program grew out of. Now in its 19th season, with six members (up from
-    four last year), Valley X designs, builds, and programs a new robot every year, writes its own
-    open-source software, and runs outreach for teams across Arizona.
+    team the rest of the program grew out of. Now in its 19th season, Valley X designs, builds, and
+    programs a new robot every year, writes its own open-source software, and runs outreach for
+    teams across Arizona.
   mission: >-
     To create a welcoming space where students get hands-on experience in design, CAD, building,
     and programming. Through the engineering design process, we develop students' STEM skills,
@@ -46,10 +47,10 @@
       body: >-
         Second pick on the Franklin Division alliance with 6433 The Neutrinos and 724 RedNek
         Robotics, which won the World Championship in St. Louis during the Cascade Effect season.
-    - title: Two-time Inspire Award winner
+    - title: Three-time Inspire Award winner
       body: >-
-        FTC's top honor, won at the 2023 High Country – Flagstaff Qualifier and the 2025
-        Saguaro Blossom – Microchip Qualifier #2.
+        FTC's top honor, won at the High Country – Flagstaff Qualifier (2023–24), the Saguaro
+        Blossom – Microchip Qualifier #2 (2025–26), and the Quartz – Waddell Qualifier (2026–27).
     - title: 2024 Arizona Championship division champions
       body: >-
         Captained the alliance that won the Grand Canyon Division and reached the state final,
@@ -60,8 +61,9 @@
         Canyon Division, then earned the team's first Premier Event trip, to Western Edge.
     - title: BIOBUZZ 2026–27
       body: >-
-        Built Born Yesterday, a beta version of our main robot, in under 48 hours, then won the
-        Inspire Award 3rd Place at the season-opening Roadrunner – Gilbert Qualifier.
+        Built Born Yesterday, a beta version of our main robot, in under 48 hours. It won the
+        Inspire Award 3rd Place at the Roadrunner – Gilbert Qualifier, then the Inspire Award at
+        the Quartz – Waddell Qualifier.
 
 - id: "12841"
   number: "12841"
@@ -75,6 +77,7 @@
   url: /teams/12841/
   first_url: https://ftc-events.firstinspires.org/team/12841
   scout_url: https://ftcscout.org/teams/12841
+  hero_photo: coding-session
   photo: strategy-session
   photo_w: 987
   photo_h: 519

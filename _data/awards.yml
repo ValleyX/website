@@ -1,11 +1,15 @@
 # Source: FIRST official event records (ftc-events / frc-events.firstinspires.org).
 # Newest season first. Mark an award `major: true` to highlight it.
-# FIRST's online records start in 2019, so earlier seasons are only listed where verified.
+# FIRST's online records start in 2019. Earlier seasons are listed only where verified
+# (2014–15: 2015 FIRST Championship results and Valley Christian Schools news coverage).
 
 "2844":
   - season: "2026–27"
     game: BIOBUZZ
     awards:
+      - award: Inspire Award
+        event: Quartz – Waddell Qualifier
+        major: true
       - award: Inspire Award, 3rd Place
         event: Roadrunner – Gilbert Qualifier
   - season: "2025–26"
@@ -130,6 +134,9 @@
         major: true
       - award: Silicon Division Finalist Alliance
         event: West Super-Regional, Oakland
+      - award: State Championship winner
+        event: Arizona Championship
+        major: true
 
 "12841":
   - season: "2025–26"
