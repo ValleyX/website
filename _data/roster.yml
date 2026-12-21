@@ -8,6 +8,11 @@
       class_of: "'27"
       tag: Captain
       roles: Programming
+    - name: Matt E.
+      grade: Junior
+      class_of: "'28"
+      tag: Vice captain
+      roles: CAD, Build
     - name: Matt B.
       grade: Junior
       class_of: "'28"
